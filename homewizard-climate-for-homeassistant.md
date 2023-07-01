@@ -1,1 +1,1 @@
-Welcome to the homewizard-climate-hass wiki!
+here is a list of all the devices this package supports
